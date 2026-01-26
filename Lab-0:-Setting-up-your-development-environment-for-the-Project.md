@@ -66,7 +66,7 @@ NOTE: Instructions for Apple Silcon Mac and Virtual Box version 7.2.4. If using 
 
 ## Install Volttron 
 
-1. Fork the Volttron repo from [GitHub - cs5500-neu/volttron: VOLTTRON Distributed Control System Platform](https://github.com/cs5500-neu/volttron)
+1. Fork the Volttron repo: [https://github.com/cs5500-01-sp26/volttron](https://github.com/cs5500-01-sp26/volttron)
 2. Now that your team has a forked repo, clone the team's forked repo onto your VM and NOT on your local machine. Ensure that you open a terminal and SSH into your VM.
 3. Install these dependencies: `sudo apt install gcc python3-dev install python3.12-venv`
 4. Navigate to your `volttron` folder
@@ -122,50 +122,7 @@ UUID AGENT                    IDENTITY            TAG STATUS          HEALTH
 
 Notice the UUID of this agent and its status. The agent has not started. Start it by running the following command and using the agent's UUID:
 
-`vctl startt 6e`
-
-Follow this same pattern for starting the other agents in this tutorial.
-
-#### Install a Platform Driver
-
-Read [Platform Driver — VOLTTRON 9.0.4 documentation](https://volttron.readthedocs.io/en/main/agent-framework/driver-framework/platform-driver/platform-driver.html#)
-
-Install the agent: `vctl install services/core/PlatformDriverAgent --config services/core/PlatformDriverAgent/platform-driver.agent --vip-identity platform.driver`
-
-
-Start the agent; see example of how an agent is started in the Install Listener Agent section. 
-
-#### Install a Fake Driver
-
-Read [Fake Driver — VOLTTRON 9.0.4 documentation](https://volttron.readthedocs.io/en/9.0.4/agent-framework/driver-framework/fake-driver/fake-driver.html)
-
-Installing a Fake Driver or any driver that implements the Driver Framework requires some additional steps and is different from how agents are usually installed. It requires the Platform Driver Agent to be installed first. 
-
-Refer to [Fake Driver — VOLTTRON 9.0.4 documentation](https://volttron.readthedocs.io/en/9.0.4/agent-framework/driver-framework/fake-driver/fake-driver.html#installation) on installing a Fake Driver. 
-
-Or follow these steps:
-
-0. Navigate to the root of the repo
-1. Stop the Platform Driver agent:`vctl stop <UUID of Platform Driver Agent`
-2. Run `mkdir config`
-3. Copy fake config to config: `cp examples/configurations/drivers/fake.config config/` 
-4. Copy fake data file to config: `cp examples/configurations/drivers/fake.csv config/`
-5. Add the files to the Config Store: `vctl config store platform.driver devices/campus/building/fake config/fake.config` and `vctl config store platform.driver fake.csv config/fake.csv --csv`
-6. Start the Platform Driver agent and Listener Agent
-7. View the logs in `volttron.log` which is located in the root level of your repo. You should see data being displayed from the Listener Agent, which is listening to all data being sent to the Message Bus. 
-
-
-
-#### Install an SQL Historian
-
-Read: [SQLHistorian — VOLTTRON 9.0.4 documentation](https://volttron.readthedocs.io/en/develop/volttron-api/services/SQLHistorian/README.html)
-
-Install an SQL Historian that uses sqlite as its database. 
-
-Install the prerequisite sqlite3: `sudo apt install sqlite3`
-
-On your own, install and start an SQL Historian agent that uses an sqlite database. 
-
+`vctl start 6e`
 
 ## Troubleshooting
 
