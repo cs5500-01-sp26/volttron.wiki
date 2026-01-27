@@ -17,6 +17,8 @@ If using a Windows machine, refer to [these instructions](https://www.youtube.co
   * For the Apple Silicon Mac, download the ARM64 version, [here](https://cdimage.ubuntu.com/ubuntu/releases/noble/release/ubuntu-24.04.3-desktop-arm64.iso)
   * Link to the mirror [download library for version 24.03](https://cdimage.ubuntu.com/ubuntu/releases/noble/release/)
 
+* Ensure that your machine has the latest update for its OS (e.g. macOS, Windows)
+
 ## Install VirtualBox
 
 1. Double-click the VirtualBox DMG file.
