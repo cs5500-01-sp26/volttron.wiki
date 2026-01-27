@@ -69,7 +69,7 @@ NOTE: Instructions for Apple Silcon Mac and Virtual Box version 7.2.4. If using 
 ## Install Volttron 
 
 1. Fork the Volttron repo: [https://github.com/cs5500-01-sp26/volttron](https://github.com/cs5500-01-sp26/volttron)
-2. Now that your team has a forked repo, clone the team's forked repo onto your VM and NOT on your local machine. Ensure that you open a terminal and SSH into your VM.
+2. ~~Now that your team has a forked repo, clone the team's~~ clone your forked repo onto your VM and NOT on your local machine. Ensure that you open a terminal and SSH into your VM.
 3. Install these dependencies: `sudo apt install gcc python3-dev install python3.12-venv`
 4. Navigate to your `volttron` folder
 5. Install volttron : `python3 bootstrap.py --drivers --force`
