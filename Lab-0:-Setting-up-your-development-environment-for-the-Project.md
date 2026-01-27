@@ -55,7 +55,7 @@ NOTE: Instructions for Apple Silcon Mac and Virtual Box version 7.2.4. If using 
 1. Run `sudo systemctl status ssh`; notice the status set to inactive. We need to set this to running. 
 1. Run `sudo systemctl start ssh`
 1. Run `sudo systemctl enable ssh`
-1. Run `sudo systemctl status ssh`; verify that the app is now `running` and `enabled`. This configuration will allow you to `ssh` into the VM using your terminal on your host machine and not have to open a GUI. 
+1. Run `sudo systemctl status ssh`; verify that the app is now `running` and `enabled`. This configuration will allow you to `ssh` into the VM using your terminal on your host machine and not have to open a GUI. Note: If the app is showing `inactive`, try rerunning `sudo systemctl start ssh`.
 1. Poweroff the VM
 1. Right click the VM on the VirtualBox console. 
 1. Expand the `Network` tab on the left
